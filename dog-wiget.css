@@ -1,0 +1,12 @@
+dog-widget {
+  --bg-color: #f0f8ff;
+  --text-color: #2c3e50;
+  --font-size: 1.2rem;
+  --accent-color: #4ecdc4;
+}
+
+body {
+      background: #c28c8c;
+      margin: 0;
+      padding: 2rem;
+    }
